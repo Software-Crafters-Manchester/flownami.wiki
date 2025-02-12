@@ -1,4 +1,4 @@
-This is the place to come if you're looking for information on setting up the project, learning about the technology we've chosen, or want to catch up on what we've done in previous sessions.
+The Flownami Wiki is the place to come if you're looking for information on setting up the project, learning about the technology we've chosen, or want to catch up on what we've done in previous sessions.
 
 # Documentation
 
