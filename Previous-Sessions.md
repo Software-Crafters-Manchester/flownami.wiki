@@ -4,7 +4,7 @@ We're keeping notes about what we've covered each week, so that people who join 
 
 [Software Crafters Manchester meetup]: https://www.meetup.com/software-crafters-manchester/
 
-- [[2025-02-06 Pull Requests and CI]]
-- [[2025-01-30 Planning Release 1]]
-- [[2025-01-23 Creating the Deno Project]]
-- [[2025-01-16 Project Kickoff]]
+- [[20250206 Pull Requests and CI]]
+- [[20250130 Planning Release 1]]
+- [[20250123 Creating the Deno Project]]
+- [[20250116 Project Kickoff]]
