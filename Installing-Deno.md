@@ -1,26 +1,28 @@
-The Deno [docs on installing Deno] are excellent.
+The official [docs on installing Deno][official docs] are excellent.
 
-If you'd like the short version, if you're on a Mac and have Homebrew installed can run:
+If you'd like the short version, read on.
+
+If you're on a Mac and have Homebrew installed you can run:
 
 ```sh
 brew install deno
 ```
 
-If you don't have Homebrew, or are on Linux, you can run:
+If you're on Linux (or a Mac that doesn't have Homebrew) you can run:
 
 ```sh
 curl -fsSL https://deno.land/install.sh | sh
 ```
 
-Deno will be downloaded and installed into the `~/.deno` directory.
+It's not generally a good idea to "pipe" scripts that you find on the internet into `sh` like that, but we've checked the code. It will download and install Deno into `~/.deno` (in your home directory).
 
-Windows users should check the Deno docs (we've not had much experience with it on Windows yet).
+Windows users should follow the [official docs] (we've not had much experience with it on Windows yet).
 
-If you've installed Deno successfully you should be able to run the `deno` command, like this (the `$` symbol represents the shell prompt in the terminal window):
+If you've installed Deno successfully you should be able to run the `deno` command, like this (the `$` symbol represents the shell prompt in the terminal window; there's no need to type it in yourself):
 
 ```sh
 $ deno -v
 deno 2.1.7
 ```
 
-[docs on installing Deno]: https://docs.deno.com/runtime/getting_started/installation/
+[official docs]: https://docs.deno.com/runtime/getting_started/installation/
