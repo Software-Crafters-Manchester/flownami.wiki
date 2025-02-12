@@ -10,4 +10,4 @@ Once you've got the code checked out and Deno installed, you're ready to go.
 Also see our:
 
 - [[Notes from Previous Meetups]]
-- [[Documentation]] for the technologies we're using
+- Links to [[Documentation]] for the technologies we're using
