@@ -25,7 +25,7 @@ We:
 
 - installed [Express.js] to handle incoming HTTP requests
 - created a small app that would serve text on Flownami's home page
-- installed the EJS templating engine, to make it easy to generate HTML
+- installed the [EJS] templating engine, to make it easy to generate HTML
 
 [Express.js]: https://expressjs.com
 [EJS]: https://ejs.co
