@@ -13,18 +13,6 @@ MDN also have a great [Learn web development][learn] page, and a large collectio
 
 While we typically focus more on the code-related aspects of software development at Software Crafters, we'll also encounter some [CSS] as we build Flownami's user interface. You won't need to learn CSS as well if you're not interested, but there's an opportunity to dive in if you'd like to.
 
-## Docs for the Server
-
-To shine a light on just how much can be done with modern HTML and JavaScript, we're steering clear of "frameworks" (e.g. React, Vue, Angular, Svelte, etc). We've selected tech that provides a very thin wrapper around the features provided by HTTP servers and web browsers.
-
-Here's the documentation for the projects we're using:
-
-- [Deno](https://docs.deno.com/) — a JavaScript and TypeScript runtime that we're using to write our application server
-- [Express](https://expressjs.com/) — a lightweight library for building server-rendered web pages
-- [EJS](https://ejs.co/) — a JavaScript templating engine that we use (with Express) to produce the HTML that makes up Flownami's user interface
-
-Note that all the software in this section runs on the server, not in the browser.
-
 [HTML]: https://developer.mozilla.org/en-US/docs/Web/HTML
 [JavaScript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 [TypeScript]: https://www.typescriptlang.org/docs/
@@ -36,3 +24,25 @@ Note that all the software in this section runs on the server, not in the browse
 [performance]: https://developer.mozilla.org/en-US/docs/Web/Performance
 
 [CSS]: https://developer.mozilla.org/en-US/docs/Web/CSS
+
+## Docs for the Server
+
+To shine a light on just how much can be done with modern HTML and JavaScript, we're steering clear of "frameworks" (e.g. React, Vue, Angular, Svelte, etc). We've selected tech that provides a very thin wrapper around the features provided by HTTP servers and web browsers.
+
+Here's the documentation for the projects we're using:
+
+- Deno (see <https://docs.deno.com/>) is the JavaScript (and TypeScript) runtime that we're using to write our server. The docs are excellent. In particular:
+  - [Fundamentals] provides a good overview of how Deno works, and is well worth your time
+  - The [Examples] are very useful, illustrating things like how to test your code, deploy your site, etc
+  - The [Reference docs] are very thorough (it's a good idea to familiarise yourself with what kind of things are covered in here, once you've kicked the tyres a bit)
+- [Express] — a lightweight library for building server-rendered web pages
+- [EJS] — a JavaScript templating engine that we use (with Express) to produce the HTML that makes up Flownami's user interface
+
+Note that all the software in this section runs on the server, not in the browser. We'll be writing most of the code that runs in the browser ourselves!
+
+[Fundamentals]: https://docs.deno.com/runtime/fundamentals/
+[Examples]: https://docs.deno.com/examples/
+[Reference docs]: https://docs.deno.com/runtime/reference/
+
+[Express]: https://expressjs.com/
+[EJS]: https://ejs.co/
