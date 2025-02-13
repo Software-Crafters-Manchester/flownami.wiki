@@ -2,7 +2,7 @@
 
 We're keen that everybody who comes along to the meetup is able to contribute code to Flownami.
 
-We could achieve that by giving everybody access to push their code to the main Flownami repository, but that could take up quite a lot of time.
+We could achieve that by giving everybody access to push their code to the main Flownami repository, but that could take up quite a lot of time at the start of each session.
 
 Instead, we're going to try using one of GitHub's more powerful features: collaborating via forks.
 
@@ -20,9 +20,11 @@ Follow the steps below:
 2. Find the "Fork" button in the row of buttons at the top of the page, and click it
 3. You'll be asked to confirm a few settings (the defaults should be fine); click the "Create fork" button at the bottom of the page
 
-If all went according to plan you'll now be looking at a page that shows the Flownami repository, but the URL should look something like "https://github.com/youruser/flownami".
+If all went according to plan you'll now be looking at a page that shows the Flownami repository, but the URL should look something like:
 
-If you have a look around you'll be able to see that your fork has copies of all the work (and commits) in the shared repository.
+    https://github.com/youruser/flownami
+
+If you have a look around you'll see that your fork has copies of all the work (and commits) in the shared repository.
 
 You'll also be able to see a link back to the "upstream" repository, just under the page's main heading (look for the "forked from" link).
 
@@ -58,4 +60,13 @@ deno install
 deno task test
 ```
 
+Did it work?
+
+## Keeping in sync with "upstream"
+
+When you push or pull commits to/from a Git repository, Git usually makes an assumption about which "remote" repository you want to talk to.
+
+When you clone a repository Git remembers the URL of the repository that you copied it from, and stores that inside your local repository.
+
+The concept of another copy of your local repository is known in Git as "a remote".
 
