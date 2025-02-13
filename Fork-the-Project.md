@@ -24,7 +24,7 @@ If all went according to plan you'll now be looking at a page that shows the Flo
 
     https://github.com/youruser/flownami
 
-If you have a look around you'll see that your fork has copies of all the work (and commits) in the shared repository.
+If you have a look around you'll see that your fork has copies of all the work (and commits) in the Software Crafters (i.e. "upstream") repository.
 
 You'll also be able to see a link back to the "upstream" repository, just under the page's main heading (look for the "forked from" link).
 
