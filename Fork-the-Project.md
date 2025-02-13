@@ -107,3 +107,5 @@ You'll know it works if:
 
 - it prints out information about the commits it retrieved, or
 - prints nothing at all, which means there were no new commits to fetch.
+
+That's the end of the setup process. You're ready to make a branch and start coding...
