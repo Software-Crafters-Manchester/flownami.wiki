@@ -85,9 +85,9 @@ origin  https://github.com/youruser/flownami.git (fetch)
 origin  https://github.com/youruser/flownami.git (push)
 ```
 
-We're going to add the main Software Crafters repository as another remote, that we're going to call "upstream".
+We're going to add the main Software Crafters repository as another remote. We're going to call it "upstream".
 
-We'll use the upstream remote later on to retrieve changes made by other members of the group, to keep our fork up to date.
+We'll use the upstream remote later on to pull down changes made by other members of the group, to keep our fork up to date.
 
 ```sh
 git remote add upstream https://github.com/Software-Crafters-Manchester/flownami.git
@@ -95,10 +95,15 @@ git remote add upstream https://github.com/Software-Crafters-Manchester/flownami
 
 If you check your remotes with `git remote -v` you should see both origin and upstream listed in the output.
 
-Check that you've got the URL correct by telling Git to retrieve commits from upstream.
+Test your connection to the upstream repository by telling Git to fetch any new commits from upstream:
 
 ```sh
 git fetch upstream
 ```
 
-It'll print an error if something's not right. If it works it might tell you which commits it retrieved, or print nothing at all if you've already got all the commits that are available on the upstream repository.
+It'll print an error if something's not right.
+
+You'll know it works if:
+
+- it prints out information about the commits it retrieved, or
+- prints nothing at all, which means there were no new commits to fetch.
