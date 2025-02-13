@@ -66,7 +66,39 @@ Did it work?
 
 When you push or pull commits to/from a Git repository, Git usually makes an assumption about which "remote" repository you want to talk to.
 
-When you clone a repository Git remembers the URL of the repository that you copied it from, and stores that inside your local repository.
+In Git terminology, the concept of another repository on another computer (whether that's on GitHub, or on somebody else's computer) is known as "a remote".
 
-The concept of another copy of your local repository is known in Git as "a remote".
+When you clone a repository Git remembers the URL of the repository that you copied it from, and stores that inside your local repository by defining a "remote" called "origin".
 
+You can type `git remote` to list remotes. You'll probably only have one called "origin":
+
+```sh
+$ git remote
+origin
+```
+
+Check which Git repository each of your remotes point to with `git remote -v`:
+
+```sh
+$ git remote -v
+origin  https://github.com/youruser/flownami.git (fetch)
+origin  https://github.com/youruser/flownami.git (push)
+```
+
+We're going to add the main Software Crafters repository as another remote, that we're going to call "upstream".
+
+We'll use the upstream remote later on to retrieve changes made by other members of the group, to keep our fork up to date.
+
+```sh
+git remote add upstream https://github.com/Software-Crafters-Manchester/flownami.git
+```
+
+If you check your remotes with `git remote -v` you should see both origin and upstream listed in the output.
+
+Check that you've got the URL correct by telling Git to retrieve commits from upstream.
+
+```sh
+git fetch upstream
+```
+
+It'll print an error if something's not right. If it works it might tell you which commits it retrieved, or print nothing at all if you've already got all the commits that are available on the upstream repository.
