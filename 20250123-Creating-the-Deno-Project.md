@@ -1,4 +1,4 @@
-After [[last week's meetup|20250116 Project Kickoff]], where we decided to write Flownami in TypeScript (and Paul suggested that we should use [Deno](https://deno.com) instead of Node.js), @gma and @alasdairsmith had a play with Deno.
+After [[last week's meetup|20250116 Project Kickoff]], where we decided to write Flownami in TypeScript (and Paul suggested that we should use [Deno](https://deno.com) instead of Node.js), Graham and Alasdair had a play with Deno.
 
 It's great, and comes with great support for TypeScript without faffing with setting up the developer tools that make TypeScript development easier (e.g. tsc, ts-node, tsx, prettier, or eslint). Deno comes with all that stuff out of the box.
 
