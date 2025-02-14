@@ -37,7 +37,7 @@ The Deno team have provided us with [configuration to run tests] on GitHub Actio
 
 Graham came up with a single command that started the server, ran the tests, and then stopped the server, and while he (I) thought it worked, it later turned out to be buggy.
 
-GitHub determine whether your tests pass or fail by checking the "exit code" of your test command. If you're interested in the details, the Deno docs talk about how "Deno tasks" (defined in `deno.json`) report their exit code in the [deno task docs].
+GitHub determine whether your tests pass or fail by checking the [exit code] of your test command. If you're interested in the details, the Deno docs talk about how "Deno tasks" (defined in `deno.json`) report their exit code in the [deno task docs].
 
 Don't worry too much though, Graham (I) realised that a) there was a bug, and b) there's a nicer way to do it. I converted the single command line into a short shell script called [test.sh], and got Deno to run that. It's easier to read, and works properly.
 
@@ -51,6 +51,7 @@ In future, we expect to change the way we write tests for the code that generate
 
 [configuration to run tests]: https://docs.deno.com/runtime/reference/continuous_integration/
 [deno task docs]: https://docs.deno.com/runtime/reference/cli/task/#syntax
+[exit code]: https://docs.deno.com/runtime/reference/cli/task/#exit-status-variable
 [test.sh]: https://github.com/Software-Crafters-Manchester/flownami/blob/main/test.sh
 
 ## Next time
