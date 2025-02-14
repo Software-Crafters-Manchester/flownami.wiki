@@ -4,6 +4,7 @@ We're keeping notes about what we've covered each week, so that people who join 
 
 [Software Crafters Manchester meetup]: https://www.meetup.com/software-crafters-manchester/
 
+- [[20250213 Start HTML and CSS for board page]]
 - [[20250206 Pull Requests and CI]]
 - [[20250130 Planning Release 1]]
 - [[20250123 Creating the Deno Project]]
