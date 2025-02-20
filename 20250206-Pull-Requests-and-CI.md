@@ -1,4 +1,8 @@
-Two weeks ago (see [[20250123 Creating the Deno Project]]) we created a new Deno project, and set ourselves up with a working test. We didn't quite have time to setup Continuous Integration (i.e. running our tests automatically on GitHub), so we decided to set that up today.
+Two weeks ago (see [[20250123 Creating the Deno Project]]) we created a new Deno project, and set ourselves up with a working test.
+
+We didn't quite have time to setup Continuous Integration (i.e. running our tests automatically on GitHub), so we decided to set that up today.
+
+But we started with a chat about "pull requests", why we think they'll be a good way for members of the group to work together, and showed people how to get started (by "forking" the project). 
 
 ## Pull requests
 
