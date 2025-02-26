@@ -15,7 +15,7 @@ We:
 - wrote [semantic HTML] that describes 3 columns on our app's "board"
 - wrote CSS to lay out the columns
 
-At least two of the groups submitted pull requests by the end of the evening.
+Two of the groups submitted pull requests by the end of the evening.
 
 ## Next time
 
