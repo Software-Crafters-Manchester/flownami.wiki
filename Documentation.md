@@ -1,3 +1,8 @@
+> [!TIP]
+> We **strongly recommend** that you don't use any AI tools while working on Flownami. The point of this project is to help you learn about the technology that web apps (and frameworks like React) are built with. You can't learn that by copying/pasting AI-generated code. **There are no shortcuts to becoming an effective developer — you have to invest time in reading the documentation.**
+
+Even on its best day, AI coding tools are no better than the most popular snippets of code that it can find online. This is literally the definition of "average". Is being as good as the next person with an AI coding assistant going to get you hired? If you're lucky. Take luck out of the equation by learning stuff yourself. The good news is, most people are leaning on AI tools, and they're not learning as much as you can, if you read the docs…
+
 ## The Web "Platform"
 
 One of the main goals behind building Flownami is to enable you to learn more about the technology that the web is built on. That means we'll be focusing on using **HTML** and **JavaScript**, over **HTTP**.
