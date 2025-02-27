@@ -7,7 +7,7 @@ Even on its best day, AI coding tools are no better than the most popular snippe
 
 One of the main goals behind building Flownami is to enable you to learn more about the technology that the web is built on. That means we'll be focusing on using **HTML** and **JavaScript**, over **HTTP**.
 
-You'll need to get friendly with the docs. Mozilla's Developer Network (MDN) is fantastic, hosting some of the best tutorials, guides, and reference docs for both these fundamental technologies:
+Mozilla's Developer Network (MDN) is fantastic, hosting some of the best tutorials, guides, and reference docs for both these fundamental technologies:
 
 - [HTML on MDN][HTML]
 - [JavaScript on MDN][JavaScript]
