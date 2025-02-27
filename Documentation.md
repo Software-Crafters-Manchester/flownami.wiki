@@ -1,7 +1,11 @@
 > [!TIP]
-> We **strongly recommend** that you don't use any AI tools while working on Flownami. The point of this project is to help you learn about the technology that web apps (and frameworks like React) are built with. You can't learn that by copying/pasting AI-generated code. **There are no shortcuts to becoming an effective developer — you have to invest time in reading the documentation.**
+> We **strongly recommend** that you don't use any AI tools while working on Flownami. The point of this project is to help you learn about the technology that web apps (and frameworks like React) are built with. You can't learn that by copying/pasting AI-generated code. **There are no shortcuts to becoming an effective developer — you have to invest time in your skills.**
 
-Even on its best day, AI coding tools are no better than the most popular snippets of code that it can find online. This is literally the definition of "average". Is being as good as the next person with an AI coding assistant going to get you hired? If you're lucky. Take luck out of the equation by learning stuff yourself. The good news is, most people are leaning on AI tools, and they're not learning as much as you can, if you read the docs…
+AI coding tools are trained by trawling sites like GitHub. Even on their best day, they can't suggest code that's better than the most popular similar snippets. This is literally the definition of "average".
+
+If you're looking for a job, is being as good as the next person with an AI coding assistant going to get you hired? If you're lucky, it might. But there are a lot of other people taking that approach. Take luck out of the equation by learning how to do it yourself. The good news is that most developers are leaning on AI tools.
+
+Reading the docs and coding things up yourself gives you a big competitive advantage. Ignore the desire to get code working quickly, and focus on understanding the principles behind what it's doing, and why it works.
 
 ## The Web "Platform"
 
