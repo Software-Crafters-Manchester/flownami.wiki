@@ -5,7 +5,7 @@ AI coding tools are trained by trawling sites like GitHub. Even on their best da
 
 If you're looking for a job, is being as good as the next person with an AI coding assistant going to get you hired? If you're lucky, it might. But there are a lot of other people taking that approach. Take luck out of the equation by learning how to do it yourself. The good news is that most developers are leaning on AI tools.
 
-Reading the docs and coding things up yourself gives you a big competitive advantage. Ignore the desire to get code working quickly, and focus on understanding the principles behind what it's doing, and why it works.
+**Reading the docs and coding things up yourself gives you a big competitive advantage.** Ignore the desire to get code working quickly, and focus on understanding the principles behind what it's doing, and why it works.
 
 ## The Web "Platform"
 
