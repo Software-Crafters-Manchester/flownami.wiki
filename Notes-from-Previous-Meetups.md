@@ -4,6 +4,7 @@ We're keeping notes about what we've covered each week, so that people who join 
 
 [Software Crafters Manchester meetup]: https://www.meetup.com/software-crafters-manchester/
 
+- [[20250306 Starting to add new tasks]]
 - [[20250227 Reviewing board page PRs]]
 - [[20250220 Continue HTML and CSS for board page]]
 - [[20250213 Start HTML and CSS for board page]]
